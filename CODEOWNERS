@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Re-xun
+/src/backend/database.py      @Re-xun
+/src/backend/routers/auth.py  @Re-xun
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Re-xun
